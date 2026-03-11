@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiku | KI-Workshops für Schweizer KMUs</title>
+    <meta name="description" content="Kompakte, praxisnahe KI-Workshops für Schweizer KMUs. Sparen Sie 10 Stunden pro Woche mit gezieltem Einsatz von KI. Workshops in Bern und der ganzen Schweiz.">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts: Space Grotesk for a slightly experimental modern touch, and Inter for readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/vorschau.svg">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><img src="assets/logo.svg" alt="Kiku Logo"></div>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">Über mich</a>
+                <a href="#services" class="nav-link">Angebot</a>
+                <a href="#llms" class="nav-link">Modelle</a>
+            </div>
+            <a href="#booking" class="btn btn-small header-cta">Jetzt anfragen</a>
+            <button class="burger-menu" id="burgerMenu" aria-label="Menü">
+                <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12" class="burger-line-2"></line>
+                    <line x1="3" y1="6" x2="21" y2="6" class="burger-line-1"></line>
+                    <line x1="3" y1="18" x2="21" y2="18" class="burger-line-3"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg-wrapper">
+            <!-- Placeholder for Video/Thumbnail background effect -->
+        </div>
+        
+        <div class="container hero-content fade-in">
+            <h1 class="hero-title">KI für deine Firma, Schule</h1>
+            <p class="hero-subtitle"><span class="highlight">Gewinne 10 Stunden pro Woche im Büro mit Kiku</span><br>Praktische Workshops für 400 CHF, damit du sofort Zeit und Nerven sparst.</p>
+            <div class="hero-actions">
+                <a href="#booking" class="btn btn-primary">Jetzt anfragen</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Über mich Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper fade-in scroll-appear">
+                    <!-- Image of Nick (placeholder) -->
+                    <img src="assets/nick.jpg" alt="Nick, KI-Experte und Mediamatiker" class="about-image" onerror="this.src='https://images.unsplash.com/photo-1600486913747-55e5470d6f40?auto=format&fit=crop&q=80&w=600&h=800';">
+                    <div class="image-accent"></div>
+                </div>
+                
+                <div class="about-content fade-in scroll-appear stagger-1">
+                    <h2 class="section-title">Hoi, ich bin Nick.</h2>
+                    <ul class="about-traits">
+                        <li>
+                            <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+                            <div>
+                                <strong>20 Jahre, Bern</strong>
+                                <span>Mediamatiker + KV-Ausbildung</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line></svg></div>
+                            <div>
+                                <strong>AI Affin</strong>
+                                <span>Fokus auf praktische Tools</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21h6"></path><path d="M10.5 21v-3.5a1.5 1.5 0 0 1 3 0V21"></path><path d="M12 3a6 6 0 0 0-6 6c0 2.5 1 4 2.5 5.5v2.5h7V14.5C17 13 18 11.5 18 9a6 6 0 0 0-6-6z"></path></svg></div>
+                            <div>
+                                <strong>Kreativer Kopf & Musiker</strong>
+                                <span>Out-of-the-box Denken inklusive</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <p class="about-text">
+                        Ich zeige dir, wie du mit KI nicht nur spielst, sondern echte Prozesse beschleunigst. Von der ersten Offerte bis zum letzten Social Media Post.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Angebot Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header fade-in scroll-appear">
+                <h2 class="section-title">Dein Workshop-Angebot</h2>
+                <p class="section-subtitle">Massgeschneiderte Schulung direkt bei deiner Firma (1.5 – 3h) für 400 CHF.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card fade-in scroll-appear stagger-1" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner">
+                        <!-- Front -->
+                        <div class="card-front">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg></div>
+                            <h3 class="card-title">KI Administration</h3>
+                            <p class="card-desc">Offerten, Mahnungen und Excel-Auswertungen in Sekunden generieren. Automatisiere wiederkehrende Büroarbeiten.</p>
+                            <span class="flip-hint">Klick für Details ↺</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="card-back">
+                            <h3 class="card-title">Der KV-Boost</h3>
+                            <p class="card-desc">
+                                Studien zeigen, dass KMUs durch KI-gestützte Dokumentenverarbeitung bis zu <strong>40% Zeit</strong> bei administrativen Tasks sparen.<br><br>
+                                Wir richten dir massgeschneiderte Prompts für Angebote, Rechnungen und E-Mails ein.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card fade-in scroll-appear stagger-2" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner">
+                        <!-- Front -->
+                        <div class="card-front">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></div>
+                            <h3 class="card-title">KI Marketing</h3>
+                            <p class="card-desc">Social Media Content, knackige Texte und professionelle Bilder auf Knopfdruck – ohne teure Agenturen.</p>
+                            <span class="flip-hint">Klick für Details ↺</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="card-back">
+                            <h3 class="card-title">Content Skalierung</h3>
+                            <p class="card-desc">
+                                Laut Forbes publizieren Unternehmen mit KI <strong>3-mal mehr Content</strong> bei gleicher Qualität.<br><br>
+                                Lerne, wie du mit Midjourney und ChatGPT deinen Content-Kalender für einen ganzen Monat in 2 Stunden füllst.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card fade-in scroll-appear stagger-3" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner">
+                        <!-- Front -->
+                        <div class="card-front">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
+                            <h3 class="card-title">KI Recherche</h3>
+                            <p class="card-desc">Perplexity & Co. nutzen, um komplexe Kundenfragen zu beantworten und Konkurrenzanalysen blitzschnell zu erstellen.</p>
+                            <span class="flip-hint">Klick für Details ↺</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="card-back">
+                            <h3 class="card-title">Wissensvorsprung</h3>
+                            <p class="card-desc">
+                                KI-gestützte Tools wie Perplexity reduzieren die Recherchezeit für komplexe Analysen von Tagen auf <strong>wenige Minuten</strong>.<br><br>
+                                Lerne effektives Prompting, um dir in deiner Branche einen sofortigen Informationsvorteil zu verschaffen.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card fade-in scroll-appear stagger-4" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner">
+                        <!-- Front -->
+                        <div class="card-front">
+                            <div class="card-icon"><svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+                            <h3 class="card-title">KI Datenschutz</h3>
+                            <p class="card-desc">Sensible Firmendaten schützen und KI sicher im Arbeitsalltag einsetzen, ohne Risiken einzugehen.</p>
+                            <span class="flip-hint">Klick für Details ↺</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="card-back">
+                            <h3 class="card-title">Sicherer Umgang</h3>
+                            <p class="card-desc">
+                                Bei sensiblen Firmendaten ist Vorsicht geboten. <strong>Enterprise Editions</strong> der Anbieter sammeln keine Daten für das Training.<br><br>
+                                Lerne die wichtigsten Guidelines kennen, um KI-Tools datenschutzkonform und sicher im KMU zu nutzen.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LLMs Section -->
+    <section class="llms section" id="llms" style="background-color: #fff;">
+        <div class="container">
+            <div class="section-header fade-in scroll-appear" style="text-align: center;">
+                <h2 class="section-title">Die besten KI-Modelle</h2>
+                <p class="section-subtitle">Direkt zu den Abomodellen der führenden Anbieter.</p>
+            </div>
+            
+            <div class="llms-grid">
+                <!-- ChatGPT -->
+                <a href="https://chat.openai.com/" target="_blank" rel="noopener noreferrer" class="llm-card fade-in scroll-appear stagger-1">
+                    <svg class="llm-logo" viewBox="0 0 24 24" stroke-width="2" stroke="var(--accent)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M11.217 19.384a3.501 3.501 0 0 0 6.783 -1.217v-5.167l-6 -3.35" />
+                        <path d="M5.214 15.014a3.501 3.501 0 0 0 4.446 5.266l4.34 -2.534v-6.946" />
+                        <path d="M6 7.63c-1.391 -.236 -2.787 .395 -3.534 1.689a3.474 3.474 0 0 0 1.271 4.745l4.263 2.514l6 -3.348" />
+                        <path d="M12.783 4.616a3.501 3.501 0 0 0 -6.783 1.217v5.067l6 3.45" />
+                        <path d="M18.786 8.986a3.501 3.501 0 0 0 -4.446 -5.266l-4.34 2.534v6.946" />
+                        <path d="M18 16.302c1.391 .236 2.787 -.395 3.534 -1.689a3.474 3.474 0 0 0 -1.271 -4.745l-4.308 -2.514l-5.955 3.42" />
+                    </svg>
+                    <strong>ChatGPT (OpenAI)</strong>
+                    <span style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.4;">Der Marktführer für kreative Texte und cleveres Brainstorming.</span>
+                </a>
+
+                <!-- Perplexity -->
+                <a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer" class="llm-card fade-in scroll-appear stagger-2">
+                    <svg class="llm-logo" viewBox="0 0 24 24" fill="var(--accent)"><path d="M22.3977 7.0896h-2.3106V.0676l-7.5094 6.3542V.1577h-1.1554v6.1966L4.4904 0v7.0896H1.6023v10.3976h2.8882V24l6.932-6.3591v6.2005h1.1554v-6.0469l6.9318 6.1807v-6.4879h2.8882V7.0896zm-3.4657-4.531v4.531h-5.355l5.355-4.531zm-13.2862.0676 4.8691 4.4634H5.6458V2.6262zM2.7576 16.332V8.245h7.8476l-6.1149 6.1147v1.9723H2.7576zm2.8882 5.0404v-3.8852h.0001v-2.6488l5.7763-5.7764v7.0111l-5.7764 5.2993zm12.7086.0248-5.7766-5.1509V9.0618l5.7766 5.7766v6.5588zm2.8882-5.0652h-1.733v-1.9723L13.3948 8.245h7.8478v8.087z"/></svg>
+                    <strong>Perplexity</strong>
+                    <span style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.4;">Die beste KI-Suchmaschine für tiefgreifende Recherchen.</span>
+                </a>
+
+                <!-- Gemini -->
+                <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="llm-card fade-in scroll-appear stagger-3">
+                     <svg class="llm-logo" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12.008 24C12.008 17.373 17.373 12.008 24 12.008C17.373 12.008 12.008 6.643 12.008 0C12.008 6.627 6.627 12.008 0 12.008C6.627 12.008 12.008 17.373 12.008 24z"/></svg>
+                    <strong>Google Gemini</strong>
+                    <span style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.4;">Ideal für die nahtlose Integration in Google Workspace.</span>
+                </a>
+
+                <!-- Euria -->
+                <a href="https://euria.infomaniak.com/" target="_blank" rel="noopener noreferrer" class="llm-card fade-in scroll-appear stagger-4">
+                    <svg class="llm-logo" viewBox="0 0 24 24" stroke-width="2" stroke="var(--accent)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2" stroke-linejoin="round"></polygon>
+                        <line x1="12" y1="22" x2="12" y2="15.5"></line>
+                        <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
+                        <polyline points="2 15.5 12 8.5 22 15.5"></polyline>
+                        <line x1="12" y1="2" x2="12" y2="8.5"></line>
+                    </svg>
+                    <strong>Euria (Swiss AI)</strong>
+                    <span style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.4;">Sichere Alternative für KMUs mit Datenstandort in der Schweiz.</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-section section" id="booking">
+        <div class="container cta-container fade-in scroll-appear">
+            <div class="cta-content">
+                <h2 class="cta-title">Buche deinen Workshop</h2>
+                <p class="cta-subtitle">In Bern oder bei dir vor Ort in der ganzen Schweiz.</p>
+                
+                <div class="cta-buttons">
+                    <!-- Email Link -->
+                    <a href="mailto:nick.stalder@quickline.ch" class="btn btn-primary btn-large">
+                        Per E-Mail anfragen
+                    </a>
+                    <!-- WhatsApp Link -->
+                    <a href="https://wa.me/41767618045" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-large">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+                        </svg>
+                        WhatsApp Chat
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="logo"><img src="assets/logo.svg" alt="Kiku Logo"></div>
+            <p>&copy; 2026 Kiku. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
